@@ -242,17 +242,6 @@ python -m agent.memory_manage
 
 ---
 
-##  Troubleshooting
-
-| Problem | What to do |
-|---------|------------|
-| A saved API key is wrong | Edit or delete its line in `.env` next to `tui.py`, then restart |
-| `429` or "Rate limit" | Wait and retry, ask for smaller tasks, or switch `LLM_PROVIDER` |
-| Ollama prints tool-call JSON instead of doing it | The JSON was mixed with other text; ask again or pick another model |
-| "step limit reached" | Type `continue`, or raise `recursion_limit` in `agent/agent_turn.py` |
-| Stopping takes a few seconds | It applies once the current request or tool finishes |
-
----
 
 ##  License
 
