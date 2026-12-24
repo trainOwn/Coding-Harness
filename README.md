@@ -2,7 +2,7 @@
 
 #  Coding Harness
 
-**A small, honest terminal coding agent — built step by step to learn how coding harnesses really work.**
+**A small, honest terminal coding agent — built step by step coding harnesses.**
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-powered-1C3C3C?logo=langchain&logoColor=white)](https://python.langchain.com/)
