@@ -47,8 +47,8 @@ tokens: 3465 in + 82 out, 2 model call(s)
 **Requirements:** Python 3.12 and an API key for [Groq](https://console.groq.com/keys) or [Gemini](https://aistudio.google.com/apikey), or a running Ollama with a tool-calling model (no key).
 
 ```bash
-git clone https://github.com/trainOwn/coding-harness.git
-cd coding-harness
+git clone https://github.com/trainOwn/Coding-Harness.git
+cd Coding-Harness
 ```
 
 <details>
@@ -252,7 +252,7 @@ python -m agent.memory_manage
 
 ##  License
 
-No license file yet, so default copyright applies.
+[MIT](LICENSE)
 
 <div align="center">
 
