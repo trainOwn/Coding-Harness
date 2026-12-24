@@ -17,7 +17,7 @@
 
 A terminal coding agent that chats with you, searches and reads your project, edits files, and runs commands — **and always asks before it changes anything**.
 
-It is a learning project. The safety checks reduce mistakes but are **not a sandbox**. Read every command before you approve it.
+The safety checks reduce mistakes but are **not a sandbox**. Read every command before you approve it.
 
 ```text
 > In which file is classify defined?
@@ -103,7 +103,6 @@ GROQ_API_KEY=your-groq-key
 | `CUSTOM_API_KEY` | If the server needs one | Its API key |
 | `CUSTOM_MODEL` | No | Model to use; skips the model menu |
 
-> ⚠️ `.env` is listed in `.gitignore`. Never commit it.
 
 | Provider | Default model |
 |----------|---------------|
@@ -135,9 +134,6 @@ python /path/to/coding-harness/tui.py
 | `continue` | Carry on after the step limit |
 
 ###  Project instructions
-
-If the project folder contains an `AGENT.md`, it is added to the system prompt at startup (up to 8,000 characters). Use it for build commands, conventions and layout. It is sent with every model call, so keep it short.
-
 ---
 
 ## ️ Tools
@@ -259,7 +255,5 @@ python -m agent.memory_manage
 No license file yet, so default copyright applies.
 
 <div align="center">
-
-**Built for learning. Use with care.**
 
 </div>
